@@ -1,0 +1,7 @@
+<map id="src/MD_MMRC.h" name="src/MD_MMRC.h">
+<area shape="rect" id="Node000001" title="Main header file for the MD_MMRC library." alt="" coords="100,6,223,31"/>
+<area shape="rect" id="Node000002" href="$_m_d___m_m_r_c_8cpp.html" title="Main code file for MD_MMRC library class." alt="" coords="5,81,141,106"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,42,89,82,86,78,135,38"/>
+<area shape="rect" id="Node000003" href="$_m_d___m_m_r_c___a_v_r_8cpp.html" title="Library AVR specific definitions and methods." alt="" coords="165,81,336,106"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="188,38,238,78,234,82,185,42"/>
+</map>

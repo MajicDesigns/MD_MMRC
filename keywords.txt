@@ -1,0 +1,38 @@
+# Syntax Coloring Map For MD_MMRC
+
+# Datatypes (KEYWORD1)
+MD_MMRC	KEYWORD1
+stepDirection_t	KEYWORD1
+stepSize_t	KEYWORD1
+idMotor_t	KEYWORD1
+mmaAxes_t	KEYWORD1
+mmaData_t	KEYWORD1
+
+# Methods and Functions (KEYWORD2)
+begin	KEYWORD2
+
+checkMMA	KEYWORD2
+getMMAData	KEYWORD2
+setMMAThreshold	KEYWORD2
+getMMAThreshold	KEYWORD2
+setMMADebounce	KEYWORD2
+getMMADebounce	KEYWORD2
+
+enableIR	KEYWORD2
+setIRPin	KEYWORD2
+getIRPin	KEYWORD2
+isIRAvailable	KEYWORD2
+getIRData	KEYWORD2
+getIRCommand	KEYWORD2
+
+runMotor	KEYWORD2
+stopMotor	KEYWORD2
+setStepperDirection	KEYWORD2
+setStepperSize	KEYWORD2
+releaseStepper	KEYWORD2
+runStepper	KEYWORD2
+
+# Instances (KEYWORD2)
+mmrc	KEYWORD2
+
+# Constants (LITERAL1)
